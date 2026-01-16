@@ -1,0 +1,32 @@
+.tabbar-logo img{
+    height: 120px;
+    width: 200px;
+}
+
+.tabbar-menu-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tabbar-menu-list a {
+    width: 100%;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #bfc5d2;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    border-bottom: 0.5px solid #bfc5d2;
+}
+
+.tabbar-menu-list a:hover {
+    background: #30374a;
+    color: #ffffff;
+}
+
+.tabbar-menu-list a.active {
+    background: linear-gradient(90deg, #3a5bff, #4f6bff);
+    color: #ffffff;
+}

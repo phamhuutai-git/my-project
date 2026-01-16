@@ -1,0 +1,153 @@
+.group-container {
+    width: 100%;
+    height: 100%;
+    background-color: #41485b;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    margin: 20px;
+}
+
+.search-input {
+    height: 28px;
+    padding: 0 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    width: 20%;
+}
+
+.search-btn, .create-btn {
+    height: 28px;
+    padding: 0 16px;
+    border: none;
+    background-color: #e9ecf1;
+    color: #000;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.search-btn:hover {
+    background-color: #0958d9;
+}
+
+.table-container {
+    background: #fff;
+    border: 1px solid #e0e3e7;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* Table */
+.table-content {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 15px;
+    
+}
+
+/* Header */
+.table-head th {
+    background-color: #759bec;
+    color: #000;
+    font-weight: 600;
+    padding: 14px 16px;
+    text-align: left;
+    border-right: 1px solid #e0e3e7;
+    border-bottom: 1px solid #e0e3e7;
+}
+
+.table-head th:last-child {
+    border-right: none;
+}
+
+/* Body */
+.table-body td {
+    padding: 14px 16px;
+    background-color: #1e2334;
+    border-right: 1px solid #e0e3e7;
+    border-bottom: 1px solid #e0e3e7;
+    color: #c6ddcf;
+}
+
+.table-body td:last-child {
+    border-right: none;
+}
+
+/* Hover row */
+.table-body tr:hover {
+    background-color: #f7f9fc;
+}
+
+/* Checkbox */
+.table-content input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Action buttons (icon only) */
+.table-body button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 0;
+    color: #000;
+}
+
+/* Hover icon */
+.table-body button:hover {
+    color: #1677ff;
+    /* xanh giống admin UI */
+}
+
+.pagination-wrapper {
+    margin-top: 16px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: flex-end;
+    /* đẩy sang góc phải */
+}
+
+.pagination {
+    display: flex;
+    gap: 8px;
+}
+
+.page-btn {
+    min-width: 32px;
+    height: 32px;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    color: #000;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.page-btn.active {
+    background: #1677ff;
+    color: #fff;
+    border-color: #1677ff;
+}
+
+.page-btn:hover:not(.active) {
+    background: #f5f7fa;
+}
